@@ -1,0 +1,41 @@
+id,app,store,version,period,rating,review
+C01,Fieldnote,App Store,4.2,current,1,"After the update, opening a photo makes the app crash."
+C02,Fieldnote,Google Play,4.2,current,2,The map freezes after I add a pin.
+C03,Fieldnote,App Store,4.2,current,1,It keeps closing when I add my second photo.
+C04,Fieldnote,Google Play,4.2,current,1,Black screen every time I open a shared note.
+C05,Fieldnote,App Store,4.2,current,2,"Pressing ""Attach"" crashes the editor."
+C06,Fieldnote,Google Play,4.2,current,2,The password reset link expires on arrival.
+C07,Fieldnote,App Store,4.2,current,1,Changes will not sync with my tablet.
+C08,Fieldnote,App Store,4.2,current,4,My notes are easier to find now.
+C09,Fieldnote,Google Play,4.2,current,5,Love the color tags.
+C10,Fieldnote,App Store,4.2,current,4,The export looks great.
+C11,Fieldnote,Google Play,4.2,current,3,Useful although I still want widgets.
+C12,Fieldnote,App Store,4.2,current,5,The map is my favorite feature.
+C13,Trailbook,Google Play,1.6,current,1,The app crashes on a long route.
+C14,Trailbook,App Store,1.6,current,2,The verification code never arrives.
+C15,Trailbook,Google Play,1.6,current,1,Sign in stopped working after I switched phones.
+C16,Trailbook,App Store,1.6,current,2,My backup is a week out of date.
+C17,Trailbook,Google Play,1.6,current,1,I was charged twice for one month.
+C18,Trailbook,App Store,1.6,current,4,The route editor is handy.
+C19,Trailbook,Google Play,1.6,current,5,I planned an entire trip in an hour.
+C20,Trailbook,App Store,1.6,current,5,Five stars for offline maps.
+C21,Trailbook,Google Play,1.6,current,4,Good value.
+C22,Trailbook,App Store,1.6,current,4,The new icons are easier to spot.
+C23,Trailbook,Google Play,1.6,current,5,It works on my older phone.
+C24,Trailbook,App Store,1.6,current,3,I would like a home screen widget.
+P01,Fieldnote,App Store,4.1,previous,1,The app froze while saving a picture.
+P02,Fieldnote,Google Play,4.1,previous,2,The interface is confusing.
+P03,Fieldnote,App Store,4.1,previous,1,My phone and tablet will not sync.
+P04,Fieldnote,Google Play,4.1,previous,4,Simple to set up.
+P05,Fieldnote,App Store,4.1,previous,5,Offline notes work well on the train.
+P06,Fieldnote,Google Play,4.1,previous,3,Good start.
+P07,Fieldnote,App Store,4.1,previous,4,I use this for field trips.
+P08,Fieldnote,Google Play,4.1,previous,5,Perfect for my team.
+P09,Trailbook,App Store,1.5,previous,2,My subscription still shows as expired.
+P10,Trailbook,Google Play,1.5,previous,1,It keeps logging me out.
+P11,Trailbook,App Store,1.5,previous,4,Nice way to track a hike.
+P12,Trailbook,Google Play,1.5,previous,4,The map colors are easy to read.
+P13,Trailbook,App Store,1.5,previous,5,Great for weekend walks.
+P14,Trailbook,Google Play,1.5,previous,5,Sharing routes with friends is easy.
+P15,Trailbook,App Store,1.5,previous,3,I wish it included more themes.
+P16,Trailbook,Google Play,1.5,previous,5,Runs well on a small screen.
